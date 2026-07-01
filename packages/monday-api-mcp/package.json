@@ -24,7 +24,7 @@
     "url": "https://github.com/mondaycom/monday-ai/tree/master/packages/monday-api-mcp"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.13.2",
+    "@modelcontextprotocol/sdk": "^1.26.0",
     "@mondaydotcomorg/agent-toolkit": "*",
     "@mondaydotcomorg/atp-client": "^0.19.13",
     "@mondaydotcomorg/atp-mcp-adapter": "^0.19.17",
